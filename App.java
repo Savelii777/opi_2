@@ -1,5 +1,5 @@
 public class App {
-    public static final String VERSION = "r21";
+    public static final String VERSION = "r23";
 
     public static void main(String[] args) {
         System.out.println("App revision " + VERSION);
